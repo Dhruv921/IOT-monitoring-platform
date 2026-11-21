@@ -19,4 +19,10 @@ in InfluxDB :Goal: every valid MQTT message the ingestor receives is stored in a
 
 
 
- Grafana:Goal: a live dashboard with temperature and humidity per sensor, plus an alert for temperature spikes.
+Grafana:Goal: a live dashboard with temperature and humidity per sensor, plus an alert for temperature spikes.
+Grafana runs in Docker, so it needs host.docker.internal, not localhost.
+Alert queries use a fixed range (-1m), not the dashboard time picker.
+max() catches a one-reading spike, while last() could miss it.
+Pending period of 0s, because the spike lasts only one reading.
+The DatasourceError state, and how I found the cause.
+
