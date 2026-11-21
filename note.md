@@ -16,3 +16,7 @@ Clean exit (disconnect()): the client sends an MQTT DISCONNECT packet. The broke
 Crash (process killed, network lost, power cut): no DISCONNECT packet arrives. The broker waits for the keepalive time (10 seconds in your code) with no traffic, decides the client is dead, and publishes the will. That is why every sensor shows offline.
 
 in InfluxDB :Goal: every valid MQTT message the ingestor receives is stored in a time-series database.
+
+
+
+ Grafana:Goal: a live dashboard with temperature and humidity per sensor, plus an alert for temperature spikes.
