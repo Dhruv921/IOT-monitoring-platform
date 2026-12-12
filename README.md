@@ -6,15 +6,6 @@ An end-to-end IoT monitoring system that runs entirely in Docker, with **no phys
 
 ![Dashboard](docs/dashboard.png)
 
-
-```mermaid
-flowchart LR
-    S[Simulator<br/>5 sensors] -->|MQTT publish| B[Mosquitto broker<br/>:1883]
-    B -->|MQTT subscribe| I[Ingestor<br/>Python]
-    I -->|write| D[(InfluxDB<br/>:8086)]
-    D -->|Flux queries| G[Grafana<br/>:3000]
-```
-
 ## Architecture
 
 ```mermaid
