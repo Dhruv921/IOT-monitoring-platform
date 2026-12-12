@@ -29,10 +29,10 @@
             "group": "grafana",
             "version": "v0",
             "datasource": {
-              "name": "-- Grafana --"
+            "name": "-- Grafana --"
             },
             "spec": {}
-          },
+         },
           "enable": true,
           "hide": true,
           "iconColor": "rgba(0, 211, 255, 1)",
@@ -322,96 +322,96 @@
                   "custom": {
                     "align": "auto",
                     "cellOptions": {
-                      "type": "auto"
+                    "type": "auto"
                     },
                     "footer": {
-                      "reducers": []
+                    "reducers": []
                     },
                     "inspect": false,
                     "styleField": "room",
                     "tooltip": {
-                      "field": "room",
-                      "placement": "auto"
+                    "field": "room",
+                    "placement": "auto"
                     }
-                  }
+                }
                 },
                 "overrides": [
-                  {
+                {
                     "matcher": {
-                      "id": "byName",
-                      "scope": "series",
-                      "options": "humidity"
+                    "id": "byName",
+                    "scope": "series",
+                    "options": "humidity"
                     },
                     "properties": [
-                      {
+                    {
                         "id": "unit",
                         "value": "percent"
-                      }
+                    }
                     ]
-                  }
+                }
                 ]
-              }
             }
-          }
+            }
         }
-      }
+        }
+    }
     },
     "layout": {
-      "kind": "GridLayout",
-      "spec": {
+    "kind": "GridLayout",
+    "spec": {
         "items": [
-          {
+        {
             "kind": "GridLayoutItem",
             "spec": {
-              "x": 0,
-              "y": 0,
-              "width": 12,
-              "height": 8,
-              "element": {
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 8,
+            "element": {
                 "kind": "ElementReference",
                 "name": "panel-1"
-              }
             }
-          },
-          {
+            }
+        },
+        {
             "kind": "GridLayoutItem",
             "spec": {
-              "x": 12,
-              "y": 0,
-              "width": 12,
-              "height": 8,
-              "element": {
+            "x": 12,
+            "y": 0,
+            "width": 12,
+            "height": 8,
+            "element": {
                 "kind": "ElementReference",
                 "name": "panel-2"
-              }
             }
-          },
-          {
+            }
+        },
+        {
             "kind": "GridLayoutItem",
             "spec": {
-              "x": 0,
-              "y": 8,
-              "width": 12,
-              "height": 8,
-              "element": {
+            "x": 0,
+            "y": 8,
+            "width": 12,
+            "height": 8,
+            "element": {
                 "kind": "ElementReference",
                 "name": "panel-3"
-              }
             }
-          }
+            }
+        }
         ]
-      }
+    }
     },
     "links": [],
     "liveNow": false,
     "preload": false,
     "tags": [],
     "timeSettings": {
-      "timezone": "browser",
-      "from": "now-15m",
-      "to": "now",
-      "autoRefresh": "5s",
-      "autoRefreshIntervals": [
+    "timezone": "browser",
+    "from": "now-15m",
+    "to": "now",
+    "autoRefresh": "5s",
+    "autoRefreshIntervals": [
         "5s",
         "10s",
         "30s",
@@ -422,19 +422,19 @@
         "1h",
         "2h",
         "1d"
-      ],
-      "hideTimepicker": false,
-      "fiscalYearStartMonth": 0
+    ],
+    "hideTimepicker": false,
+    "fiscalYearStartMonth": 0
     },
     "title": "IoT Monitoring",
     "variables": [],
     "preferences": {
-      "layout": {
+    "layout": {
         "kind": "GridLayout",
         "spec": {
-          "items": []
+        "items": []
         }
-      }
     }
-  }
+    }
+}
 }
